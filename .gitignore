@@ -1,0 +1,55 @@
+## Added for ScholarSync ERP 
+## Core .NET Build, Execution, and Deployment Artifacts
+#######################################################
+[Bb]in/
+[Oo]bj/
+[Log]/
+[Logs]/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+## OS Generated Files
+#####################
+.DS_Store
+Thumbs.db
+
+## IDE Specific Configurations (Visual Studio, VS Code, Rider)
+##############################################################
+.vs/
+.idea/
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.opening
+*.content
+
+## User-Specific Developer Settings
+###################################
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+appsettings.Development.json
+
+## CRITICAL: Security & Secret Management 
+## Prevents committing local secrets, DB connection strings, or JWT keys
+#######################################################################
+secrets.json
+.env
+.env.*
+*.pfx
+*.key
+*.pem
+
+## Entity Framework Core Tools & Local DB Artifacts
+####################################################
+*.db
+*.database
+*.sqlite
+*.sqlite3
+_NationalCache/
