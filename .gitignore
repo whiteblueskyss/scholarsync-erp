@@ -53,3 +53,8 @@ secrets.json
 *.sqlite
 *.sqlite3
 _NationalCache/
+
+.editorconfig
+appsettings.Development.json
+appsettings.Production.json
+appsettings.Staging.json

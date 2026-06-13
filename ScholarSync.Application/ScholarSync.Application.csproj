@@ -10,4 +10,19 @@
     <ProjectReference Include="..\ScholarSync.Domain\ScholarSync.Domain.csproj" />
   </ItemGroup>
 
+  <ItemGroup>
+    <Folder Include="Abstractions\Repositories\" />
+    <Folder Include="Abstractions\Services\" />
+    <Folder Include="Common\Constants\" />
+    <Folder Include="Common\Helper\" />
+    <Folder Include="DTOs\" />
+    <Folder Include="Services\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="AutoMapper" Version="16.1.1" />
+    <PackageReference Include="FluentValidation" Version="12.1.1" />
+    <PackageReference Include="Mapster" Version="10.0.8" />
+  </ItemGroup>
+
 </Project>

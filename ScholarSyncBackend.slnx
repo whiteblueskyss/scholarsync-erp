@@ -1,4 +1,7 @@
 <Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".editorconfig" />
+  </Folder>
   <Project Path="ScholarSync.API/ScholarSync.API.csproj" Id="3a4627a5-d5ff-4a54-8ae3-a150afa2b69a" />
   <Project Path="ScholarSync.Application/ScholarSync.Application.csproj" Id="ba17f051-279c-4769-b271-3f735ee2092b" />
   <Project Path="ScholarSync.Domain/ScholarSync.Domain.csproj" Id="15521044-9bf0-4638-a3e8-c0f58f48156b" />
