@@ -9,7 +9,7 @@ namespace ScholarSync.Infrastructure.Data
         {
         }
         public DbSet<Student> Students { get; set; }
-
+        public DbSet<Role> Roles { get; set; }
 
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
