@@ -12,6 +12,7 @@ public class Staff : BaseEntity
     public DateOnly DateOfBirth { get; set; }
     public Gender Gender { get; set; }
     public string Designation { get; set; } = null!;
+    public string? Department { get; set; }
     public DateOnly JoiningDate { get; set; }
     public EmploymentType EmploymentType { get; set; }
     public string NationalId { get; set; } = null!;

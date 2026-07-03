@@ -23,8 +23,8 @@ public class Teacher : BaseEntity
     public bool IsActive { get; set; } = true;
 
     public User? User { get; set; }
-    public ICollection<ClassTeacherAssignment> AssignClassTeacher { get; set; } = new List<ClassTeacherAssignment>();
-    public ICollection<TeacherClassSubject> AssignClassSubject { get; set; } = new List<TeacherClassSubject>();
+    public ICollection<ClassTeacherAssignment> ClassTeacherAssignments { get; set; } = new List<ClassTeacherAssignment>();
+    public ICollection<TeacherClassSubject> ClassSubjectAssignments { get; set; } = new List<TeacherClassSubject>();
     public ICollection<TeacherAttendance> Attendances { get; set; } = new List<TeacherAttendance>();
     public ICollection<StudentAttendance> RecordedAttendances { get; set; } = new List<StudentAttendance>();
 }

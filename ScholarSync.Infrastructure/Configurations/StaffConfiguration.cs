@@ -32,6 +32,9 @@ public class StaffConfiguration : IEntityTypeConfiguration<Staff>
                .HasMaxLength(100)
                .IsRequired();
 
+        builder.Property(x => x.Department)
+               .HasMaxLength(100);
+
         builder.Property(x => x.NationalId)
                .HasMaxLength(30)
                .IsRequired();

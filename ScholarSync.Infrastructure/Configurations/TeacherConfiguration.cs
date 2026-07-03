@@ -58,7 +58,7 @@ public class TeacherConfiguration : IEntityTypeConfiguration<Teacher>
                .HasForeignKey<Teacher>(x => x.UserId) // Set the foreign key in the Teacher entity to reference the User entity
                .OnDelete(DeleteBehavior.SetNull); // Set UserId to null if the associated user is deleted
 
-        builder.HasMany(x => x.AssignClassSubject)
+        builder.HasMany(x => x.ClassSubjectAssignments)
                .WithOne(tcs => tcs.Teacher)
                .HasForeignKey(tcs => tcs.TeacherId) // Set the foreign key in the TeacherClassSubject entity to reference the Teacher entity
                .OnDelete(DeleteBehavior.Cascade);
