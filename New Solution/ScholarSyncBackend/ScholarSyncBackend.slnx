@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="ScholarSync.API/ScholarSync.API.csproj" />
+  <Project Path="ScholarSync.Application/ScholarSync.Application.csproj" />
+  <Project Path="ScholarSync.Domain/ScholarSync.Domain.csproj" />
+  <Project Path="ScholarSync.Infrastructure/ScholarSync.Infrastructure.csproj" />
+</Solution>
