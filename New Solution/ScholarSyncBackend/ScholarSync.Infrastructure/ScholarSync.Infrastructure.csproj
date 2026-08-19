@@ -6,4 +6,9 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\ScholarSync.Application\ScholarSync.Application.csproj" />
+    <ProjectReference Include="..\ScholarSync.Domain\ScholarSync.Domain.csproj" />
+  </ItemGroup>
+
 </Project>
